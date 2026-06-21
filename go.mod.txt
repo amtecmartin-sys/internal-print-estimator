@@ -1,0 +1,9 @@
+
+---
+
+## 2) `go.mod`
+
+```go
+module github.com/yourorg/internal-print-estimator
+
+go 1.22

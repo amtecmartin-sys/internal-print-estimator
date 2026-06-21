@@ -1,0 +1,33 @@
+{{ define "content" }}
+<div class="card">
+  <h2>Quote Result</h2>
+  <div class="grid">
+    <div><strong>Pieces Up:</strong> {{ .PiecesUp }}</div>
+    <div><strong>Adjusted Parent Sheet Qty:</strong> {{ .AdjustedParentSheetQty }}</div>
+    <div><strong>Run Hours:</strong> {{ .RunHours }}</div>
+    <div><strong>Ink Square Feet:</strong> {{ .InkSquareFeet }}</div>
+    <div><strong>Total Cost:</strong> ${{ .TotalCost }}</div>
+    <div><strong>Cost / Unit:</strong> ${{ .CostPerUnit }}</div>
+    <div><strong>Suggested Sell Price:</strong> ${{ .SellPrice }}</div>
+    <div><strong>Sell Price / Unit:</strong> ${{ .SellPricePerUnit }}</div>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Cost Breakdown</h3>
+  <table>
+    <tr><th>Component</th><th>Amount</th></tr>
+    <tr><td>Paper</td><td>${{ .Breakdown.PaperCost }}</td></tr>
+    <tr><td>Plates</td><td>${{ .Breakdown.PlateCost }}</td></tr>
+    <tr><td>Prepress</td><td>${{ .Breakdown.PrepressCost }}</td></tr>
+    <tr><td>Press Cleanup</td><td>${{ .Breakdown.PressCleanupCost }}</td></tr>
+    <tr><td>Press Setup</td><td>${{ .Breakdown.PressSetupCost }}</td></tr>
+    <tr><td>Press Run</td><td>${{ .Breakdown.PressRunCost }}</td></tr>
+    <tr><td>Ink</td><td>${{ .Breakdown.InkCost }}</td></tr>
+    <tr><td>Trim</td><td>${{ .Breakdown.TrimCost }}</td></tr>
+    <tr><td>Packaging</td><td>${{ .Breakdown.PackagingCost }}</td></tr>
+    <tr><td>Packaging Labor</td><td>${{ .Breakdown.PackagingLaborCost }}</td></tr>
+    <tr><td>Overhead</td><td>${{ .Breakdown.OverheadCost }}</td></tr>
+  </table>
+</div>
+{{ end }}

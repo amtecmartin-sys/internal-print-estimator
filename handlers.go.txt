@@ -1,0 +1,19 @@
+package web
+
+import (
+ "html/template"
+ "net/http"
+ "strconv"
+
+ "github.com/yourorg/internal-print-estimator/internal/quotes"
+)
+
+func handleQuoteForm(w http.ResponseWriter, r *http.Request) {
+ tmpl := template.Must(template.ParseFiles(
+  "web/templates/layout.html",
+  "web/templates/quote_form.html",
+ ))
+ _ = tmpl.ExecuteTemplate(w, "layout", nil)
+}
+
+func handle

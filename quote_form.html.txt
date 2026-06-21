@@ -1,0 +1,123 @@
+{{ define "content" }}
+<div class="card">
+  <h1>Internal Print Estimator</h1>
+<p>Enter quote details and calculate a live estimate.</p>
+</div>
+
+<div class="card">
+  <form hx-post="/quote/calculate" hx-target="#result" hx-swap="innerHTML">
+    <div class="grid">
+      <div>
+        <label>Customer Name</label>
+        <input name="customer_name" value="Demo Customer">
+      </div>
+      <div>
+        <label>Job Name</label>
+        <input name="job_name" value="Flyer Quote">
+      </div>
+
+      <div>
+        <label>Description</label>
+        <textarea name="description">5,000 flyers</textarea>
+      </div>
+      <div>
+        <label>Quantity</label>
+        <input name="quantity" value="5000">
+      </div>
+
+      <div>
+        <label>Finished Width (in)</label>
+        <input name="finished_width_in" value="5.5">
+      </div>
+      <div>
+        <label>Finished Height (in)</label>
+        <input name="finished_height_in" value="8.5">
+      </div>
+
+      <div>
+        <label>Print Sides</label>
+        <select name="print_sides">
+          <option value="1">1</option>
+          <option value="2" selected>2</option>
+        </select>
+      </div>
+      <div>
+        <label>Color Count</label>
+        <input name="color_count" value="4">
+      </div>
+
+      <div>
+        <label>Color Spec</label>
+        <input name="color_spec" value="4/4">
+      </div>
+      <div>
+        <label>Ink Coverage % (decimal)</label>
+        <input name="ink_coverage_pct" value="0.75">
+      </div>
+
+      <div>
+        <label>Parent Sheet Width (in)</label>
+        <input name="parent_sheet_width_in" value="28">
+      </div>
+      <div>
+        <label>Parent Sheet Height (in)</label>
+        <input name="parent_sheet_height_in" value="40">
+      </div>
+
+      <div>
+        <label>Press Setup Count</label>
+        <input name="press_setup_count" value="1">
+      </div>
+      <div>
+        <label>Target Margin % (decimal)</label>
+        <input name="target_margin_pct" value="0.35">
+      </div>
+
+      <div>
+        <label>Stock Name</label>
+        <input name="stock_name" value="12pt C1S">
+      </div>
+      <div>
+        <label>Stock Cost / Sheet</label>
+        <input name="stock_cost_per_sheet" value="0.40">
+      </div>
+
+      <div>
+        <label>Stock Spoilage % (decimal)</label>
+        <input name="stock_spoilage_pct" value="0.05">
+      </div>
+      <div>
+        <label>Prepress Hours</label>
+        <input name="prepress_hours" value="1">
+      </div>
+
+      <div>
+        <label>Prepress Rate</label>
+        <input name="prepress_rate" value="35">
+      </div>
+      <div>
+        <label>Press Cleanup Hours</label>
+        <input name="press_cleanup_hours" value="1">
+      </div>
+
+      <div>
+        <label>Press Hourly Rate</label>
+        <input name="press_hourly_rate" value="63">
+      </div>
+      <div>
+        <label>Press Setup Hours</label>
+        <input name="press_setup_hours" value="2">
+      </div>
+
+      <div>
+        <label>Plate Cost Each</label>
+        <input name="plate_cost_each" value="15">
+      </div>
+      <div>
+        <label>Ink $ / Sq Ft</label>
+        <input name="ink_sqft_rate" value="0.006">
+      </div>
+
+      <div>
+        <label>Trim Hourly Rate</label>
+        <i
