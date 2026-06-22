@@ -120,4 +120,37 @@
 
       <div>
         <label>Trim Hourly Rate</label>
-        <i
+        <input name="trim_hourly_rate" value="36.5">
+      </div>
+      <div>
+        <label>Packaging Unit Cost</label>
+        <input name="packaging_unit_cost" value="1.5">
+      </div>
+
+      <div>
+        <label>Packaging Labor Rate</label>
+        <input name="packaging_labor_rate" value="25">
+      </div>
+      <div>
+        <label>Packaging Labor Hours</label>
+        <input name="packaging_labor_hours" value="0.45">
+      </div>
+
+      <div>
+        <label>Carton Count</label>
+        <input name="carton_count" value="3">
+      </div>
+      <div>
+        <label>Overhead Multiplier</label>
+        <input name="overhead_multiplier" value="0.75">
+      </div>
+    </div>
+
+    <div style="margin-top: 18px;">
+      <button type="submit">Calculate Quote</button>
+    </div>
+  </form>
+</div>
+
+<div id="result"></div>
+{{ end }}
